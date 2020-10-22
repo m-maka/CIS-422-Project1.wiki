@@ -16,13 +16,13 @@ Personal Goals: Get reverse geocoding (api, lat/long to street address) working 
 Accomplished?: Yes got a basic reverse geocoding working, using Open Route Service<br/>
 
 ### 10/09/2020 Friday meeting:
-Quetions:
+Quetions:<br/>
   Flask virtual environment, how does that work for other users<br/>
   How much hand holding on api keys do we need to do?<br/>
 
 Mapuauna noted that she got Flask file upload working<br/>
 
-Personal Goals: Get Turn detection working\n
+Personal Goals: Get Turn detection working<br/>
 Accomplished?: No, ran into problems with Open Route Service (see below)<br/>
 
 Turn detection notes:<br/>
@@ -51,8 +51,7 @@ Started work on function to clean up directions received from Google<br/>
 Proposal for project 2:<br/>
 	Ideas: We don't have ideas because we are not sure of limitations/parameters<br/>
         Also we are very much focused on project 1<br/>
-Max brought up distance:<br/>
-	Is it a running total or per-step?<br/>	
+Max brought up distance: Is it a running total or per-step?<br/>	
 	Do we need some sort of check for where the start and end are very similar?<br/>
 	Talked about general plan for tests<br/>
 	Tests: do we hard code an output to test against, or some other method?<br/>
@@ -79,7 +78,7 @@ Mapuauna said she is trying to run gpxparse in flask, but is not seeing the prin
 Max brought up documentation, and we realized possibly we should have been pushing to the developer wiki this entire time, instead of one push at the end<br/>
 Outside of documentation we need to focus on in/out in Flask, not sure how to run our program from Flask<br/>
 What should our output look like? Where does the Powered by Google image go? -on same page as output it would appear<br/>
-Project 2?\n
+Project 2?<br/>
 	-Not geocoding, Mapuana would like to do something with react(which is in javascript)<br/>
 	-Some sort of social media project?<br/>
 
@@ -93,7 +92,7 @@ Mapuana notes to me for looking at the Flask work she had done:<br/>
 Kept getting 500 error at first, watch out for that. To run yourself will need to create a virtual environment.<br/>
 
 Max working on tests, going to see if sys will work<br/>
-What are we doing with the UTM file? Move to deprecated file so it can still be a available resource?<br/>
+What are we doing with the UTM file? Move to deprecated file so it can still be an available resource?<br/>
 
 Personal Goals: Figure out how a user can run flask, create their own virtual environment, or can we provide that?<br/>
 By Wednesday, have some sort of output working<br/>
