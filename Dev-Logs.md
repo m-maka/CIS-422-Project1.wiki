@@ -100,6 +100,37 @@ Accomplished?: Somewhat. Have a better idea of how to get Flask working, based o
 
 ### Post Monday meeting:
 Had Mapuana push her code, now trying to figure out Flask, was able to get a basic call to execute working, but it does not allow for the multiple file support Mapuana had mentioned before. Figured out redirecting, general idea of how different Flask pages are called.<br/>
+
 # Max Aguirre
+
+### Week 1
+
+We had one meeting on Friday, in which we planned how to structure the program, what approach to follow, and made a schedule that detailed our weekly progress plans: We'd get some input processing working (Converting a GPX file into usable data), a basic user interface for users to be able to provide their own GPX files, and the necessary functions to convert the extracted lattitude/longitude coordinates into the UTM system, to facilitate future operations.
+
+### Week 2
+
+Started working on the files: Brandon began writing a file to extract and process GPX files into usable coordinates, while I began writing the file to convert those coordinates into the UTM system, as well as calculating distances between points. Mapuana started working on user input.
+
+On my end, most of this week was spent learning about the UTM coordinate system and trying to think how I would be able to use this system to calculate distances between points. At some point I tried to use the UTM points to calculate distances, but when compared to the distances provided by the geopy.distance module, there was some difference between the two results.
+
+Near the end of the week, Mapuana shifted gears and instead of pursuing a command line input for our minimum product, we decided to set up a Flask application for the program to run on. Meanwhile, on Friday, before our weekly meeting, I met with our professor to try to understand how to use the UTM coordinate system for our purposes.
+
+This week's Friday meeting was mostly a progress report, in which Mapuana said she'd met with our professor too, and together they reworked the program structure and she got a mini Flask tutorial from him.
+
+### Week 3
+
+At the Monday meeting, Brandon reported that the geocoding service we were using was not working properly when it reached a certain street. By the nature of the street (Highway 99), we realized that perhaps it was too outdated, so we searched for a better service. After failing to find one, we decided to pivot to a different approach: using Google Maps' API to get street addresses from coordinates. Luckily, we found this out after having accomplished our Week 2 plan, but in the end I had to scrap my UTM files since they would not be used anymore.
+
+After changing the approach, we kept our original goal of getting a working program by the end of the week, but it was important to note (I may have forgotten to mention this in the meeting) that since Mapuana was already working on a Flask interface since the start, the time we had reserved in Week 4 for improving the interface could be used if any problems arose.
+
+So, after Brandon switched to working with the Google Maps API, I shifted to building and trying to automate tests for the program. I decided these would be independent from the Flask program, so I prepared the testing file outside of the source code. I also tried to continue on the turn direction detection with UTM, but after realizing that the input and function structure were dependent on the output of the turn detection file that Brandon scrapped, I was unsure how to proceed.
+
+### Week 4
+
+At this point, we have mostly had a working program, so we started (over the weekend of Week 3) to focus more on documentation. But then we realized that most of the documentation would have to be written once the program was entirely structured, to best explain everything. So I started updating the README file and the Programmer Documentation initially, expecting to be able to flesh them out more once the program was ready.
+
+On Wednesday, we had a very long meeting to ensure that all bugs were addressed and the program was runnable. Personally I think we were behind schedule at this point, since I still needed to ensure our tests worked fine. We had been testing directly against routes, but I wanted to make it easy for anyone running the program to be able to generate a comparable cue sheet. So I fetched some files from the web to test, and generate a comparable output.
+
+I also decided to scrap the UTM turn calculation file, and decided to only push the distance calculation functions I wrote in case any of them would be useful to potential expanders or modifiers.
 
 # Mapuana Maka
