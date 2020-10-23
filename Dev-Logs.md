@@ -130,6 +130,11 @@ Output to textfile not working, going to output to string instead<br/>
 String output working but newlines aren't showing up<br/>
 	-Added a cs style that made newlines work<br/>
 
+### 10/23/2020 Friday:
+Final sprint to get everything working<br/>
+Fleshed out documentation, made clear installation and user instructions, updated programmer documentation, tested on different machines<br/>
+everything is working we're going to make it!<br/>
+
 # Max Aguirre
 
 ### Week 1
