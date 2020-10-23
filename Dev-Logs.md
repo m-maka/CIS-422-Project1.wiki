@@ -162,6 +162,8 @@ On Wednesday, we had a very long meeting to ensure that all bugs were addressed 
 
 I also decided to scrap the UTM turn calculation file, and decided to only push the distance calculation functions I wrote in case any of them would be useful to potential expanders or modifiers.
 
+On the last two days, I realized that sometimes, one test was not working to 100% accuracy. I then modified it to account for that, and we documented that sometimes the directions trip up when they reach a weird point. We also began trying to account for possibilities of the program crashing.
+
 # Mapuana Maka
 
 ### Week 1
