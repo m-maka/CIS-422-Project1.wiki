@@ -101,6 +101,35 @@ Accomplished?: Somewhat. Have a better idea of how to get Flask working, based o
 ### Post Monday meeting:
 Had Mapuana push her code, now trying to figure out Flask, was able to get a basic call to execute working, but it does not allow for the multiple file support Mapuana had mentioned before. Figured out redirecting, general idea of how different Flask pages are called.<br/>
 
+### 10/21/2020 Wednesday Meeting:<br/>
+API KEY:<br/>
+I mentioned giving instructions on where the api key should go within execute.py, Max suggested using Flask to do it, which is a good idea.<br/>
+	-need to add a text field to insert the key, then have a way to pass it to the upload function<br/>
+Alternatively, Max suggested we could also have a text file, that users put their api key into, and have execute.py read it from there.<br/>
+	-Whatever we choose to do, should also work with the testing files<br/>
+Side note: Got the return added to the execute.py file<br/>
+FLASK:<br/>
+What output would Flask like best?<br/>
+How does Flask output information?<br/>
+
+Things still needing to be finished:<br/>
+Output, Reading in the API key, Documentation, Deployment<br/>
+
+Have done by tomorrow:<br/>
+Personal Goals: Get output formatted by tomorrow's meeting, have a textfile system for reading the api key in<br/>
+Accomplished?: Got output formatted, but we ended up changing the output to better work with Flask. Max got the api key system started<br/>
+
+### 10/22/2020 Thursday Meeting:<br/>
+Talked about why Google image might not be showing up. Could be that it was the white version of the image<br/>
+	Changing to color version seemed to fix the problem<br/>
+Max: Testing having issues finding upload file(since when it calls find turns it does in a different directory). For now just going to add an uploads folder to testing folder<br/>
+Where do we want execute? In app.py or on its own?<br/>
+Current api key system doesn't seem like it will work<br/>
+How should we get at the api key? Can we pass a path? Or maybe a config template to put the key in?<br/>
+Output to textfile not working, going to output to string instead<br/>
+String output working but newlines aren't showing up<br/>
+	-Added a cs style that made newlines work<br/>
+
 # Max Aguirre
 
 ### Week 1
